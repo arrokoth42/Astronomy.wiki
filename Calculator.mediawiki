@@ -1,0 +1,17 @@
+⚠️ The project is in french !
+
+My astronomy calculator is a small code project who can help to calculate some mathematical formulas.
+
+It can calculate :
+*a gravity with the mass of the body and his radius.
+*an orbital period with the mass and the radius of the body.
+*an escape velocity with the mass and the radius of the body.
+*a density with the mass and the radius of the body.
+*a temperature of a body in the Solar System with the albedo and the distance of the body.
+*an apparent magnitude of the body in the Solar System with the absolute magnitude and the distance of the body.
+*a distance with a parallax with the parallax and the distance in meters of the body.
+*a luminosity with the magnitude and the distance of the body.
+*an orbital speed in an elliptical orbit with the mass, the instantaneous distance and the semi-major axis of the body.
+*a rotation period with the radius and the equatorial rotation speed of the body.
+*an orbital escape velocity with the mass and the distance of the body.
+*a stellar mass with the luminosity of the star.
