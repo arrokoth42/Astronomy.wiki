@@ -1,0 +1,13 @@
+⚠️ The project is in french!
+Kepler is a small code project which can help memorize or calculate formulas related to Kepler's laws.
+== Utilities ==
+=== Kepler's laws ===
+Kepler's three laws are included in the code and can be invoked by the program using "loi1", "loi2" and "loi3", which write laws 1, 2, and 3, respectively.
+=== Calculations ===
+The program can calculate :
+*a semi-major axis with the periastron and the apoastron of the body.
+*a semi-minor axis with the semi-major axis and the excentricity of the body.
+*an excentricity with the semi-major axis and the semi-minor axis of the body.
+*a periastron with the semi-major axis and the excentricity of the body.
+*an apoastron with the semi-major axis and the excentricity of the body.
+*a focal length with the semi-major axis and the excentricity of the body.
