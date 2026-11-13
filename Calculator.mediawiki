@@ -1,4 +1,4 @@
-⚠️ The project is in french !
+⚠️ The project is in french!
 
 My astronomy calculator is a small code project who can help to calculate some mathematical formulas.
 
