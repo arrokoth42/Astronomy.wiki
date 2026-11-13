@@ -1,6 +1,6 @@
 ⚠️ The project is in french!
 
-My astronomy calculator is a small code project who can help to calculate some mathematical formulas.
+My astronomy calculator is a small code project which can help calculate some mathematical formulas.
 
 It can calculate :
 *a gravity with the mass of the body and his radius.
